@@ -4,10 +4,7 @@
   callPackage,
 }:
 let
-  inherit (callPackage ../wlroots { }) wlroots;
-  patched = (sway-unwrapped.override { inherit wlroots; }).overrideAttrs (old: {
-    patches = (old.patches or [ ]) ++ [ ./add-meson-dep.patch ];
-  });
+  patched = sway-unwrapped.override { inherit (callPackage ../wlroots { }) wlroots; };
 in
 {
   sway-unwrapped = patched;
