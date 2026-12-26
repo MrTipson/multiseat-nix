@@ -3,6 +3,7 @@
   fetchpatch,
   wlroots,
   wlroots_0_19,
+  wlroots_0_20,
 }:
 let
   drm-lease-manager = callPackage ../drm-lease-manager { };
@@ -22,4 +23,5 @@ in
 {
   wlroots = wlroots.overrideAttrs wlr-override;
   wlroots_0_19 = wlroots_0_19.overrideAttrs wlr-override;
+  wlroots_0_20 = wlroots_0_20.overrideAttrs wlr-override;
 }

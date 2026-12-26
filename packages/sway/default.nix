@@ -4,7 +4,7 @@
   callPackage,
 }:
 let
-  patched = sway-unwrapped.override { inherit (callPackage ../wlroots { }) wlroots; };
+  patched = sway-unwrapped.override { inherit (callPackage ../wlroots { }) wlroots_0_20; };
 in
 {
   sway-unwrapped = patched;
