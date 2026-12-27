@@ -1,0 +1,9 @@
+[package]
+name = "dlmclient-rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+libc = "0.2.192"
+socket2 = "0.6.7"
+zerocopy = { version = "0.8.66", features = ["derive"] }
