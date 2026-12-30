@@ -1,0 +1,90 @@
+diff --git a/Cargo.lock b/Cargo.lock
+index 2e282175..e70c5b2e 100644
+--- a/Cargo.lock
++++ b/Cargo.lock
+@@ -842,6 +842,16 @@ dependencies = [
+  "libloading",
+ ]
+ 
++[[package]]
++name = "dlmclient-rs"
++version = "0.1.0"
++source = "git+https://github.com/MrTipson/multiseat-nix.git?rev=010f3885e555bb305ef730bf39bbf63919ea6910#010f3885e555bb305ef730bf39bbf63919ea6910"
++dependencies = [
++ "libc",
++ "socket2",
++ "zerocopy",
++]
++
+ [[package]]
+ name = "downcast-rs"
+ version = "1.2.1"
+@@ -1799,9 +1809,9 @@ dependencies = [
+ 
+ [[package]]
+ name = "libc"
+-version = "0.2.189"
++version = "0.2.192"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "3eaf3ede3fee6db1a4c2ee091bf8a8b4dccdc6d17f656fb07896ee72867612f2"
++checksum = "8cccbe505377e09edd634cc071be482879f2a2c6e8503a71693da34dba924308"
+ 
+ [[package]]
+ name = "libdisplay-info"
+@@ -2099,6 +2109,7 @@ dependencies = [
+  "clap_complete",
+  "clap_complete_nushell",
+  "directories",
++ "dlmclient-rs",
+  "drm-ffi",
+  "fastrand",
+  "futures-util",
+@@ -3267,7 +3278,7 @@ checksum = "e8e2fb0f499abb4d162f2bedad68f5ef91a1682b5a03596ddb67efd37768d100"
+ [[package]]
+ name = "smithay"
+ version = "0.7.0"
+-source = "git+https://github.com/Smithay/smithay.git?rev=907cdaa774f9d7d62a2767a4de98bd4c6780df12#907cdaa774f9d7d62a2767a4de98bd4c6780df12"
++source = "git+https://github.com/Smithay/smithay.git?rev=caba3cd40ec4bdb6c2c2df63c9272adc8783bc31#caba3cd40ec4bdb6c2c2df63c9272adc8783bc31"
+ dependencies = [
+  "aliasable",
+  "appendlist",
+@@ -3360,6 +3371,16 @@ dependencies = [
+  "serde",
+ ]
+ 
++[[package]]
++name = "socket2"
++version = "0.6.7"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "6c82ecb6d3ec0fdcb95f7888314ae961077031c05fb6977ed0f27dab5433f17b"
++dependencies = [
++ "libc",
++ "windows-sys 0.61.2",
++]
++
+ [[package]]
+ name = "static_assertions"
+ version = "1.1.0"
+@@ -4688,18 +4709,18 @@ dependencies = [
+ 
+ [[package]]
+ name = "zerocopy"
+-version = "0.8.57"
++version = "0.8.66"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "d35102a9f36d089ccae9e4c6802bc118be4487b80aaffc0ab4e0cf5ce92d2873"
++checksum = "cba8a86aee14fc8cc6c208af60854b3d4ab7185a9a369a12c648faa2716ff42a"
+ dependencies = [
+  "zerocopy-derive",
+ ]
+ 
+ [[package]]
+ name = "zerocopy-derive"
+-version = "0.8.57"
++version = "0.8.66"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "146c01f5ab44258da43cf276c74a2763db2ff3969c9c652c3f2de07041d0b2bc"
++checksum = "f89bca3b96ceb3cfcb4572790402f977442270d252b9a8504ebc258760c55f94"
+ dependencies = [
+  "proc-macro2",
+  "quote",
