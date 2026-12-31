@@ -10,6 +10,7 @@ use crate::protocol::{Opcode, Request, get_address, receive_lease_fd, send_dlm_c
 
 mod protocol;
 
+#[derive(Debug)]
 pub struct Lease {
     socket: Socket,
     fd: Option<Arc<OwnedFd>>,
